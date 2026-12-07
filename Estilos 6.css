@@ -1,0 +1,203 @@
+/* Estructura generada para: .Estrella>.C$*18>.R$*18 */
+.Estrella {
+  display: flex;
+  width: fit-content;
+}
+
+.Estrella > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.Estrella > div > div {
+  width: 10px; /* Tamaño de cada píxel */
+  height: 10px;
+}
+
+.Estrella .C1 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  animation: color06 3s infinite; }
+.Estrella .C1 .R7 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C2 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C2 .R7 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C2 .R8 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C2 .R15 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C2 .R16 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C2 .R17 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C3 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C3 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C3 .R8 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C3 .R9 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C3 .R13 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C3 .R14 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C3 .R15 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C3 .R16 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C3 .R17 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C4 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C4 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C4 .R8 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C4 .R9 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C4 .R10 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C4 .R11 { background-color: rgba(218, 218, 218, 0.133); }
+.Estrella .C4 .R12 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C4 .R13 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C4 .R14 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C4 .R15 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C4 .R16 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C4 .R17 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C5 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C5 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C5 .R8 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C5 .R9 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C5 .R10 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C5 .R11 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C5 .R12 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C5 .R13 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C5 .R14 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C5 .R15 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C5 .R16 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C5 .R17 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C6 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C6 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C6 .R8 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C6 .R9 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C6 .R10 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C6 .R11 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C6 .R12 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C6 .R13 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C6 .R14 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C6 .R15 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C6 .R16 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C7 .R4 { background-color: rgba(217, 219, 214, 0.365); }
+.Estrella .C7 .R5 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C7 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C7 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C7 .R8 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C7 .R9 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C7 .R10 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C7 .R11 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C7 .R12 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C7 .R13 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C7 .R14 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C7 .R15 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C7 .R16 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C8 .R3 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C8 .R4 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C8 .R5 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C8 .R6 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C8 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C8 .R8 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C8 .R9 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C8 .R10 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C8 .R11 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C8 .R12 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C8 .R13 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C8 .R14 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C8 .R15 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C9 .R2 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C9 .R3 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R4 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R5 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R6 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R8 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R9 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R10 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R11 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R12 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R13 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C9 .R14 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C10 .R2 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C10 .R3 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R4 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R5 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R6 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R8 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R9 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R10 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R11 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R12 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R13 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C10 .R14 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C11 .R3 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C11 .R4 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C11 .R5 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C11 .R6 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C11 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C11 .R8 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C11 .R9 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C11 .R10 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C11 .R11 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C11 .R12 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C11 .R13 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C11 .R14 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C11 .R15 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C12 .R5 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C12 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C12 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C12 .R8 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C12 .R9 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C12 .R10 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C12 .R11 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C12 .R12 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C12 .R13 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C12 .R14 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C12 .R15 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C12 .R16 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C13 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C13 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C13 .R8 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C13 .R9 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C13 .R10 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C13 .R11 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C13 .R12 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C13 .R13 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C13 .R14 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C13 .R15 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C13 .R16 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C14 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C14 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C14 .R8 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C14 .R9 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C14 .R10 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C14 .R11 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C14 .R12 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C14 .R13 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C14 .R14 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C14 .R15 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C14 .R16 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C14 .R17 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C15 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C15 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C15 .R8 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C15 .R9 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C15 .R10 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C15 .R12 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C15 .R13 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C15 .R14 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C15 .R15 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C15 .R16 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C15 .R17 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C16 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C16 .R7 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C16 .R8 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C16 .R9 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C16 .R13 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C16 .R14 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C16 .R15 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C16 .R16 { background-color: rgba(226, 172, 46, 1); }
+.Estrella .C16 .R17 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C17 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C17 .R7 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C17 .R8 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C17 .R15 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C17 .R16 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C17 .R17 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C18 .R6 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+.Estrella .C18 .R7 { background-color: rgba(0, 0, 0, 1); animation: color06 3s infinite;  }
+
+@keyframes color06 {
+  0% {}
+  50% { background-color: rgb(173, 211, 161); }
+  75% { background-color: rgb(47, 150, 64); }
+  47.5% { background-color: rgb(80, 119, 75); }
+}

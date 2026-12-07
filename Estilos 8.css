@@ -1,0 +1,273 @@
+/* Estructura generada para: .Carnivora>.C$*18>.R$*22 */
+.Carnivora {
+  display: flex;
+  width: fit-content;
+}
+
+.Carnivora > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.Carnivora > div > div {
+  width: 10px; /* Tamaño de cada píxel */
+  height: 10px;
+}
+
+.Carnivora .C2 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C2 .R4 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C2 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C2 .R6 { background-color: rgba(214, 214, 214, 0.267); }
+.Carnivora .C2 .R10 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C2 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C2 .R12 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C2 .R18 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C2 .R19 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C3 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C3 .R3 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C3 .R4 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C3 .R5 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C3 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C3 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C3 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C3 .R10 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C3 .R11 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C3 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C3 .R13 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C3 .R14 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C3 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C3 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C3 .R19 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C3 .R20 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C4 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C4 .R3 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C4 .R4 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C4 .R5 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C4 .R6 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C4 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C4 .R8 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C4 .R9 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C4 .R10 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C4 .R11 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C4 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C4 .R13 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C4 .R14 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C4 .R15 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C4 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C4 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C4 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C4 .R20 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C5 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C5 .R3 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C5 .R4 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C5 .R5 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C5 .R6 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C5 .R7 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C5 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C5 .R9 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C5 .R10 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C5 .R11 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C5 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C5 .R13 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C5 .R14 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C5 .R15 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C5 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C5 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C5 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C5 .R20 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C6 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C6 .R4 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C6 .R5 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C6 .R6 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C6 .R7 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C6 .R8 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C6 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C6 .R10 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C6 .R11 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C6 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C6 .R13 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C6 .R14 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C6 .R15 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C6 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C6 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C6 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C6 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C6 .R20 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C7 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C7 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C7 .R7 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C7 .R8 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C7 .R9 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C7 .R10 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C7 .R11 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C7 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C7 .R13 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C7 .R14 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C7 .R15 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C7 .R16 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C7 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C7 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C7 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C7 .R20 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C8 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C8 .R8 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C8 .R9 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C8 .R10 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C8 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C8 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C8 .R13 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C8 .R14 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C8 .R15 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C8 .R16 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C8 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C8 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C8 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C8 .R20 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C8 .R21 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C9 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C9 .R9 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C9 .R10 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C9 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C9 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C9 .R13 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C9 .R14 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C9 .R15 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C9 .R16 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C9 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C9 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C9 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C9 .R20 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C9 .R21 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C10 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C10 .R9 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C10 .R10 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C10 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C10 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C10 .R13 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C10 .R14 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C10 .R15 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C10 .R16 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C10 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C10 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C10 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C10 .R20 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C10 .R21 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C11 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C11 .R8 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C11 .R9 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C11 .R10 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C11 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C11 .R12 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C11 .R13 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C11 .R14 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C11 .R15 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C11 .R16 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C11 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C11 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C11 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C11 .R20 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C11 .R21 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C12 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C12 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C12 .R7 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C12 .R8 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C12 .R9 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C12 .R10 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C12 .R11 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C12 .R12 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C12 .R13 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C12 .R14 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C12 .R15 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C12 .R16 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C12 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C12 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C12 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C12 .R20 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C12 .R21 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C13 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C13 .R4 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C13 .R5 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C13 .R6 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C13 .R7 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C13 .R8 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C13 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C13 .R10 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C13 .R11 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C13 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C13 .R13 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C13 .R14 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C13 .R15 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C13 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C13 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C13 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C13 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C13 .R20 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C14 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C14 .R3 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C14 .R4 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C14 .R5 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C14 .R6 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C14 .R7 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C14 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C14 .R9 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C14 .R10 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C14 .R11 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C14 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C14 .R13 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C14 .R14 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C14 .R15 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C14 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C14 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C14 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C14 .R20 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C15 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C15 .R3 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C15 .R4 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C15 .R5 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C15 .R6 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C15 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C15 .R8 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C15 .R9 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C15 .R10 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C15 .R11 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C15 .R12 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C15 .R13 { background-color: rgba(253, 6, 6, 1); }
+.Carnivora .C15 .R14 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C15 .R15 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C15 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C15 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C15 .R19 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C15 .R20 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C16 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C16 .R3 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C16 .R4 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C16 .R5 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C16 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C16 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C16 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C16 .R10 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite; }
+.Carnivora .C16 .R11 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C16 .R12 { background-color: rgba(255, 255, 255, 1);animation:alternate color08 3s infinite;  }
+.Carnivora .C16 .R13 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C16 .R14 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C16 .R15 { background-color: rgba(214, 214, 214, 0.267); }
+.Carnivora .C16 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C16 .R18 { background-color: rgba(36, 174, 27, 1); }
+.Carnivora .C16 .R19 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C16 .R20 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C17 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C17 .R4 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C17 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C17 .R10 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C17 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C17 .R12 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C17 .R13 { background-color: rgba(210, 209, 210, 0.667); }
+.Carnivora .C17 .R18 { background-color: rgba(0, 0, 0, 1); }
+.Carnivora .C17 .R19 { background-color: rgba(0, 0, 0, 1); }
+
+@keyframes color08 {
+  0% {}
+  50% { background-color: rgb(122, 141, 12); }
+  75% { background-color: rgb(175, 231, 20); }
+  47.5% { background-color: rgb(236, 220, 78); }
+}
